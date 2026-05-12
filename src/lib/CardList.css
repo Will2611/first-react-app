@@ -1,0 +1,13 @@
+.card {
+  display: inline-block;
+}
+
+.card-list {
+  display: flex;
+  flex-direction: row;
+  list-style-type: none;
+  gap: 20px;
+  align-items: left;
+  overflow-x: scroll;
+  scroll-behavior: smooth;
+}

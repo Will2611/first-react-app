@@ -1,0 +1,10 @@
+.product-card {
+  background-color: white;
+  width: 350px;
+  text-align: left;
+  h2,
+  h6 {
+    color: black;
+    margin-block: 0;
+  }
+}
