@@ -1,11 +1,11 @@
 import { Children } from "react";
-import "./CardList.css";
+import "./CardListHolder.css";
 
-function CardList({ keyList = [], children }) {
-  const cardList = Children.map(children, (v, index) => {
+function CardListHolder({ keyList = [], children }) {
+  const cardList = Children.map(children, (child, index) => {
     return (
       <li key={`${keyList[index]}` || index} className="card">
-        {v}
+        {child}
       </li>
     );
   });
@@ -16,4 +16,4 @@ function CardList({ keyList = [], children }) {
   );
 }
 
-export default CardList;
+export default CardListHolder;

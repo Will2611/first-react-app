@@ -19,14 +19,14 @@ import DefaultComp from "./defaultComp";
 import JSXExmaple from "./lib/JSXExmample";
 import ProductCard from "./lib/ProductCard";
 import productList from "./lib/products";
-import CardList from "./lib/CardList";
+import CardListHolder from "./lib/CardListHolder";
 
 function App() {
   // return <DefaultComp />;
   const [name, setName] = useState("John Doe");
   productList;
   const cardList = productList.map(
-    ({ productName, productPrice, paymentOptions }, index) => {
+    ({ productName, productPrice, paymentOptions }) => {
       return (
         <ProductCard
           productName={productName}
@@ -38,7 +38,9 @@ function App() {
   );
   return (
     <>
-      <CardList>{cardList}</CardList>
+      <CardListHolder keyList={productList.map(({ id }) => id)}>
+        {cardList}
+      </CardListHolder>
     </>
   );
 }
