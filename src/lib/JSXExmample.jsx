@@ -1,7 +1,7 @@
 import { useEffect, useState, Children } from "react";
 import heroImg from "../assets/hero.png";
 
-function JSXExmaple({ name, age, children }) {
+function JSXExmaple({ name = "John Doe", age = 42, children }) {
   const [time, setTime] = useState(new Date());
 
   useEffect(() => {
@@ -18,7 +18,7 @@ function JSXExmaple({ name, age, children }) {
   //     setClock(dateToClock(time));
   //   }, [time]);
 
-  const [firstChild, ...remainderChildren] = Children.map(children, (v) => v);
+  // const [firstChild, ...remainderChildren] = Children.map(children, (v) => v);
 
   const userInfo = (
     <div>
@@ -27,11 +27,12 @@ function JSXExmaple({ name, age, children }) {
       <p>Next year, you will be {age + 1}</p>
     </div>
   );
+
   return (
     <>
       <h1>Welcome to React</h1>
       <p> This is my First React component</p>
-      {children ? firstChild : <p>Nothing here</p>}
+      {/* {children ? firstChild : <p>Nothing here</p>} */}
       <p>
         Current Time:
         {time.toLocaleTimeString()}
@@ -47,7 +48,7 @@ function JSXExmaple({ name, age, children }) {
       />
       {userInfo}
 
-      {remainderChildren.length > 0 ? remainderChildren : <p>No extra prop</p>}
+      {/* {remainderChildren.length > 0 ? remainderChildren : <p>No extra prop</p>} */}
     </>
   );
 }

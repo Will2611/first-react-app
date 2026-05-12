@@ -13,7 +13,7 @@ function ProductCard({ productName, productPrice, paymentOptions }) {
           {count > 1 ? "months" : "month"}
         </h6>
         <br />
-        <img src="/" alt={productName} style={{ "align-self": "center" }} />
+        <img src="/" alt={productName} style={{ alignSelf: "center" }} />
         <br />
       </div>
     </>
